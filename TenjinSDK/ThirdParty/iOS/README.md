@@ -6,7 +6,7 @@ so cloning + building the plugin is one step — no fetch needed.
 
 ## Current bundled version
 
-The xcframework currently committed here is **TenjinSDK 1.19.1**.
+The xcframework currently committed here is **TenjinSDK 1.21.0**.
 
 ## Bumping the version
 

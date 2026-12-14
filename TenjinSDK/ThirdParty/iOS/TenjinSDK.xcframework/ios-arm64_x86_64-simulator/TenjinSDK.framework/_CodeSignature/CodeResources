@@ -58,55 +58,55 @@
 		</data>
 		<key>Headers/TenjinSDK-Swift.h</key>
 		<data>
-		Eq1pMf43xCBSLjkzNfjgfrW/Evc=
+		JIVwse9wSgj4rOlLHn7sUmSG9Uc=
 		</data>
 		<key>Headers/TenjinSDK.h</key>
 		<data>
-		ODnZMHApI4R2PnZwwnk0kFIxgFs=
+		H+l1ST8IZlMhYwKlc4iUUIm5uhk=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		JyTbb9O44lungVTfyvcutAH1DZM=
+		oTmuM1K++T/SlfLCs5GDPqh9aCc=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ICouFmqR5R0pve5SeYLK1YoOp4E=
+		ZqFNfVBdB8Usmj99DIWzO7jUcB8=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vJaAXEblZefKFR5s72b3inNkXzY=
+		zJ9+k96TH4s15KDCkLaBtDh7j40=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		O8Wn3Gu8k1fXa9WzXYhIq+riVG4=
+		l8xgQ9HQ6g0u0gHl2sNWXFOqBoY=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		vJaAXEblZefKFR5s72b3inNkXzY=
+		zJ9+k96TH4s15KDCkLaBtDh7j40=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		FyuwKtI9ZZikrO+4OOr8UeEmGts=
+		IGIQY1TVVbNdB8+NmDSEo+Jss0c=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ICouFmqR5R0pve5SeYLK1YoOp4E=
+		ZqFNfVBdB8Usmj99DIWzO7jUcB8=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		YykN/L1CvR2/tDxlERkvJEGrViY=
+		ov3231n5o946OVH9GLCrMnvkhUI=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ABu5B5uoC6AxjegeuZcY2YIRpcU=
+		ht8nEIJP+43O1/tTKltMZbqsHwM=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		YykN/L1CvR2/tDxlERkvJEGrViY=
+		ov3231n5o946OVH9GLCrMnvkhUI=
 		</data>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sgR4BYDex4Wm5anEZ89CpDLoccU=
+		wPNtw7RFBkcvrRU01a4xUH1g5ig=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
-		ZgZkUSvBfEzKqWNcw+WRrHWAHzk=
+		a5U5A5usud1ALR6JmIcVPTXGnNk=
 		</data>
 		<key>PrivateHeaders/AsyncOperation.h</key>
 		<data>
@@ -150,7 +150,7 @@
 		</data>
 		<key>PrivateHeaders/TenjinConst.h</key>
 		<data>
-		8GaQ7Mbf2WXlUc2hP7eX+hrdsOQ=
+		HW97qINRmxPzzvnduBiiVzpZMX0=
 		</data>
 		<key>PrivateHeaders/TenjinIAPHelper.h</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>PrivateHeaders/TenjinImpl.h</key>
 		<data>
-		CJtoNMaDDlIjeRrNfqePkE7pmk8=
+		35MZTtaryG/ZkNqURLecz9z9Xls=
 		</data>
 		<key>PrivateHeaders/TenjinUtil.h</key>
 		<data>
@@ -170,7 +170,7 @@
 		</data>
 		<key>TenjinEvent.momd/QueueEvent.mom</key>
 		<data>
-		cxbgqZdM4Uy5Kko+NFLsrRT8m7w=
+		g0HbuLCxM2qFKwaFuY6TsdTcMzA=
 		</data>
 		<key>TenjinEvent.momd/VersionInfo.plist</key>
 		<data>
@@ -274,84 +274,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bOe/P5F8Ma02QrO4zgeshNcKUWb3FmtUo7Q1/xGpS9Q=
+			FBu+twurQjCRQZJO7z74JON8UkEJVck6s2FFuOBqOXs=
 			</data>
 		</dict>
 		<key>Headers/TenjinSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b+j7WLiQZldraUBX7fzJDyqepSr5ojd9imax2LaWTOk=
+			VUg4RuAc282R02L/D1L+XRfup3iVjWWYNlwRByqrrKc=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hCXWGqMn9uL6CuEnpOelPXG6kcND47KTkSYtbAqGk7A=
+			KAWJH7fyn3fJWHUB9Oe3dVMqqS4YdkcEzOWOzQc4sM0=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xeV+szw9VcuM/oNHYa9W6hJyo+z6uhBKpqPWeauOj90=
+			a/XB0xTpMbyD2StqoWGejztFztAZNLxZuSv2VbzepJ0=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2014E/OHts/qCmFwB4onIPgUWOlD0EgePhzf2fKHXeE=
+			cVt+X3BJiMcCqalRtOPCxnoGOGxVuq8LjKpKeObPAGM=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xeV+szw9VcuM/oNHYa9W6hJyo+z6uhBKpqPWeauOj90=
+			a/XB0xTpMbyD2StqoWGejztFztAZNLxZuSv2VbzepJ0=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dAUBkXf+L1JawPuZgHZb6yqZIDZ4FyQ7W+NT58EPzE4=
+			DpXV0DvVjOaI+YRSFJCOw8CbGUTieVD8ArA3nc8KDUY=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hCXWGqMn9uL6CuEnpOelPXG6kcND47KTkSYtbAqGk7A=
+			KAWJH7fyn3fJWHUB9Oe3dVMqqS4YdkcEzOWOzQc4sM0=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+y/n9rp40BXOP3NkgFa7rm4uvHTkMdrPgmv9tzZ24Ms=
+			cWkixlGmrBWTxvK6y0NMeSgOxI4OfxBZRrye3mT/XBo=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rrCVDXWrxq0d2ZEaKtqfBFClhdBBL5UAbW4nHX6s6Q8=
+			93yLM464LU6esKQzG9g9kLApp2w15pXm3B3Ogt44RFE=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+y/n9rp40BXOP3NkgFa7rm4uvHTkMdrPgmv9tzZ24Ms=
+			cWkixlGmrBWTxvK6y0NMeSgOxI4OfxBZRrye3mT/XBo=
 			</data>
 		</dict>
 		<key>Modules/TenjinSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Ahk/CiluW/ybgK8S4tj1n5GXk0/j0UK/3NgsA3anBY=
+			0rV/tdXin2HhYiQ9hP82R7GuEike6wH51axy5I7sDAg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -365,7 +365,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			k44L0hH+byKJ/QemLFr2FCQAQtocXOp2THl0wPl8c+c=
+			VA/L5ZRZUJQ0SIfrpH/IfbD4m4N/ADC3CSTSSrFQbo8=
 			</data>
 		</dict>
 		<key>PrivateHeaders/AsyncOperation.h</key>
@@ -428,7 +428,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zxwhm2slPiwCOUPk7Dk5ZjxK3mXPs1ACeDVwh8VNufY=
+			VT37saJc4qnMdWE4BxqWNUZ/epfsWxebv3ut1aZd6ag=
 			</data>
 		</dict>
 		<key>PrivateHeaders/TenjinIAPHelper.h</key>
@@ -442,7 +442,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4pl9fIwLeP6qsXfECW35e9hbMXpGo8ypU3ipD7L7VUs=
+			gWHIU7eMf7peKpAPmyvS2LppO+EZfHHYJyrjZ8CIKtg=
 			</data>
 		</dict>
 		<key>PrivateHeaders/TenjinUtil.h</key>
@@ -463,7 +463,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yaY587cBm2FGtXB+hNekuHKGthgEyo/lXjh24/AGmAI=
+			AbEaHdZgm7iMZ8GRpzphXqFaKgb6RM1bomvSOdW+gq4=
 			</data>
 		</dict>
 		<key>TenjinEvent.momd/VersionInfo.plist</key>
