@@ -278,8 +278,7 @@ UTenjinBPLibrary::GetAttributionInfo(Cb);
 ```
 
 `Json` is the raw payload — `ad_network`, `campaign_id`, `campaign_name`,
-`site_id`, `creative_name`, etc. **LiveOps Campaigns is a paid Tenjin
-feature** — contact your Tenjin account manager to enable it.
+`site_id`, `creative_name`, etc.
 
 ### <a id="deep-links"></a>Deep links
 
@@ -447,9 +446,6 @@ The other ILRD networks supported by Tenjin's native iOS/Android SDKs
 only Unity SDKs at this time, so they're intentionally omitted here. If
 upstream publishes a UE plugin for any of them, the corresponding method
 is one drop-in addition — the Tenjin native side already supports it.
-
-> ILRD is a paid Tenjin feature — please contact your Tenjin account
-> manager before sending ILRD events in production.
 
 ### <a id="app-store"></a>App Store (Google Play / Amazon / Other)
 
